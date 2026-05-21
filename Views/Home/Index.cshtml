@@ -1,0 +1,27 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="row mt-5">
+    <div class="col-md-4">
+       <div class="card text-white bg-primary mb-3 shadow">
+           <div class=" card-body">
+               <h5 class="card-title"> Total Students</h5>
+               <h2>@ViewBag.TotalStudents</h2>
+               </div>
+                </dIV>
+               </div>
+
+        <div class=" =col-md-4">
+            <div class=" card text-white bg-success mb-3 shadow">
+                <div class="card-body">
+                    <h5 class="card-title">Manage Students</h5>
+                    <a asp-controller="Students"
+                    asp-action="Index"
+                    class="btn btn-light mt-2">
+                    Open
+                </a>
+                </div>
+            </div>
+        </div>
+        </div>
